@@ -28,7 +28,12 @@ This is a hosted (remote) server. There's nothing to install or run locally.
 
 **Claude** (web or desktop): [Customize → Connectors](https://claude.ai/customize/connectors) → **+ Add** → *Add custom connector* → paste the endpoint → sign in.
 
-**Claude Code**: `claude mcp add --transport http docket-room https://docketroom.ai/api/mcp`, then `/mcp` to sign in.
+**Claude Code**: install the plugin, which adds the server and three skills:
+```bash
+claude plugin marketplace add makinglyai/docket-room-mcp
+claude plugin install docket-room@docket-room
+```
+Then run `/mcp` in a session to sign in. For the server alone: `claude mcp add --transport http docket-room https://docketroom.ai/api/mcp`.
 
 **ChatGPT**: add a custom connector (in developer mode) with the endpoint above, then sign in.
 
@@ -59,6 +64,16 @@ Step-by-step setup, with one-click install for Cursor and VS Code: [docketroom.a
 - Show me the full history of TX SB 1188 and flag the votes that mattered.
 - Is this sentence actually in the enrolled text of TX SB 1188? "…"
 - Only email me weekly about my tracked bills, and alert me 48 hours before their hearings.
+
+## Plugin skills
+
+The Claude plugin in this repository adds three skills. Ask in your own words, or call one by name:
+
+| Skill | What it does |
+|---|---|
+| `/docket-room:weekly-bill-check` | What changed on your tracked bills and keyword alerts, and the hearings coming up |
+| `/docket-room:topic-scan` | How the states and Congress are legislating on a topic, grouped by approach |
+| `/docket-room:hearing-prep` | Logistics, agenda, bill history and likely questions for one hearing |
 
 ## Plans: free to read, paid to keep watch
 
@@ -104,4 +119,4 @@ See [docketroom.ai/pricing](https://docketroom.ai/pricing).
 - Privacy: https://docketroom.ai/privacy · Terms: https://docketroom.ai/terms
 - Support: support@docketroom.ai
 
-This repository contains the server's public documentation and registry metadata (`server.json`). The service itself is hosted by Docket Room.
+This repository contains the server's public documentation, its registry metadata (`server.json`) and the Claude plugin (`.claude-plugin/`, `.mcp.json`, `skills/`). The service itself is hosted by Docket Room.
