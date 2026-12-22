@@ -11,5 +11,6 @@
   "homepage": "https://docketroom.ai/connect",
   "privacyPolicyUrl": "https://docketroom.ai/privacy",
   "repository": "https://github.com/makinglyai/docket-room-mcp",
+  "license": "MIT",
   "keywords": ["legislation", "bills", "policy", "government", "hearings", "congress", "state-legislatures"]
 }
