@@ -1,0 +1,15 @@
+{
+  "name": "docket-room",
+  "description": "The Docket Room plugin for Claude: US bills, hearings and votes.",
+  "owner": {
+    "name": "Docket Room",
+    "email": "support@docketroom.ai"
+  },
+  "plugins": [
+    {
+      "name": "docket-room",
+      "source": "./",
+      "description": "Track US legislation from Claude: weekly bill check, topic scan across states, and hearing prep."
+    }
+  ]
+}

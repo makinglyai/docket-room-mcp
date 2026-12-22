@@ -1,0 +1,16 @@
+{
+  "name": "docket-room",
+  "displayName": "Docket Room",
+  "version": "1.0.0",
+  "description": "Track US legislation from Claude: what changed on your bills this week, how states compare on a topic, and prep for a hearing. Covers all 50 states, DC and Congress.",
+  "author": {
+    "name": "Docket Room",
+    "email": "support@docketroom.ai",
+    "url": "https://docketroom.ai"
+  },
+  "homepage": "https://docketroom.ai/connect",
+  "privacyPolicyUrl": "https://docketroom.ai/privacy",
+  "repository": "https://github.com/makinglyai/docket-room-mcp",
+  "license": "MIT",
+  "keywords": ["legislation", "bills", "policy", "government", "hearings", "congress", "state-legislatures"]
+}
